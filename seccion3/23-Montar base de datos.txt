@@ -1,0 +1,12 @@
+//////////////////////////////////////////////////////////////////
+///////// Montar base de datos, en este caso maria db. (PowerShell)
+/////////////////////////////////////////////////////////////////
+
+docker run -d `
+>>   --name world-db `
+>>   -p 3308:3306 `
+>>   --env MARIADB_USER=example-user `
+>>   --env MARIADB_PASSWORD=user-password `
+>>   --env MARIADB_ROOT_PASSWORD=root-secret-password `
+>>   --env MARIADB_DATABASE=world-db `
+>>   mariadb:10.6.28-jammy
